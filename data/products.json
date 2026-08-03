@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "name": "Nike Air Max 270",
+        "brand": "Nike",
+        "category": "Homme",
+        "price": 120000,
+        "oldPrice": 140000,
+        "sizes": ["40", "41", "42", "43"],
+        "color": "Noir / Blanc",
+        "badge": "Promotion",
+        "image": "assets/images/products/nike-airmax.jpg"
+    },
+
+
+    {
+        "id": 2,
+        "name": "Adidas Ultraboost",
+        "brand": "Adidas",
+        "category": "Homme",
+        "price": 115000,
+        "oldPrice": 130000,
+        "sizes": ["39", "40", "41", "42"],
+        "color": "Blanc",
+        "badge": "Nouveau",
+        "image": "assets/images/products/adidas-ultraboost.jpg"
+    },
+
+
+    {
+        "id": 3,
+        "name": "Puma RS-X",
+        "brand": "Puma",
+        "category": "Femme",
+        "price": 98000,
+        "oldPrice": 110000,
+        "sizes": ["38", "39", "40"],
+        "color": "Rose / Blanc",
+        "badge": "Tendance",
+        "image": "assets/images/products/puma-rsx.jpg"
+    },
+
+
+       {
+        "id": 4,
+        "name": "New Balance 550",
+        "brand": "New Balance",
+        "category": "Enfant",
+        "price": 75000,
+        "oldPrice": 85000,
+        "sizes": ["35", "36", "37"],
+        "color": "Vert / Blanc",
+        "badge": "Nouveau",
+        "image": "assets/images/products/newbalance-550.jpg"
+    },
+
+    {
+        "id": 5,
+        "name": "Converse Run Star Motion",
+        "brand": "Converse",
+        "category": "Sport",
+        "price": 75000,
+        "oldPrice": 85000,
+        "sizes": ["39", "40", "41", "42"],
+        "color": "Noir / Blanc",
+        "badge": "Sport",
+        "image": "assets/images/products/converse-run-star-motion.jpg"
+    },
+
+    {
+        "id": 6,
+        "name": "Reebok Classic Leather",
+        "brand": "Reebok",
+        "category": "Lifestyle",
+        "price": 65000,
+        "oldPrice": 75000,
+        "sizes": ["39", "40", "41", "42"],
+        "color": "Blanc",
+        "badge": "Lifestyle",
+        "image": "assets/images/products/reebok-classic-leather.jpg"
+    }
+]
+
+
+
+
